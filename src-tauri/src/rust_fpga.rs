@@ -90,7 +90,7 @@ mod tests {
     #[test]
     fn test_write_register() {
         // mock address
-        const CPU_REGISTER_ADDR: u32 = 0x0002_1000;
+        const CPU_REGISTER_ADDR: u32 = 0x0000_0000_u32;
 
         // The value we want to write
         let value_to_write: u32 = u16_to_u32(0x1234, 0x5678);;
